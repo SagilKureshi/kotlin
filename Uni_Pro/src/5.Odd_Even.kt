@@ -1,5 +1,3 @@
-package Uni_pract
-
 fun main(){
     var num = 100
     if(num % 2 == 0){

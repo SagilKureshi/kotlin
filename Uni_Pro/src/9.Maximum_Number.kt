@@ -1,4 +1,3 @@
-package Uni_pract
 
 var num1 = 122
 var num2 = 122

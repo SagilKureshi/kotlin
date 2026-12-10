@@ -1,4 +1,3 @@
-package Uni_pract
 
 fun main(){
     var r = 5;

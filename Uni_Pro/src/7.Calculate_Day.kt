@@ -1,4 +1,3 @@
-package Uni_pract
 
 fun main(args: Array<String>) {
     var day = 7

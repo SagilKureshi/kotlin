@@ -1,4 +1,3 @@
-package Uni_pract
 
 fun main(){
     val month = 1

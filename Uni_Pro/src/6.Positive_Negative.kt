@@ -1,4 +1,4 @@
-package Uni_pract
+
 
 fun main(){
     var num = 19
