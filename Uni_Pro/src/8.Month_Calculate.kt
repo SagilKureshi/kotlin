@@ -20,5 +20,4 @@ fun main(){
     }
     println(result)
 
-// Outputs "Thursday" (day 4)
 }
